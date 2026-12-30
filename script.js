@@ -57,6 +57,6 @@ bookingForm.addEventListener('submit', (event) => {
     formData.get('name') && `Имя: ${formData.get('name')}`,
     formData.get('note') && `Комментарий: ${formData.get('note')}`,
   ].filter(Boolean).join('\n');
-  const whatsappUrl = `https://wa.me/77055218956?text=${encodeURIComponent(message)}`;
+  const whatsappUrl = `https://wa.me/77076406785?text=${encodeURIComponent(message)}`;
   window.location.href = whatsappUrl;
 });
